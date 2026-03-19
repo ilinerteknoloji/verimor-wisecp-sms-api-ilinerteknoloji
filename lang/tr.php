@@ -1,0 +1,23 @@
+<?php 
+return [
+    'name'                    => 'Verimor',
+    'description'             => '',
+    'description2'            => '',
+    'username'                => 'Kullanıcı Adı',
+    'username-desc'           => 'Verimor OİM üzerinden oluşturduğunuz API kullanıcı adı bilgisini giriniz.',
+    'password'                => 'API Şifresi',
+    'password-desc'           => 'Verimor OİM üzerinden oluşturduğunuz API şifresi bilgisini giriniz.',
+    'origin-name'             => 'Gönderici Başlığı',
+    'origin-name-desc'        => 'Verimor hesabınızda onaylı ve aktif olan alfanümerik başlığı giriniz.',
+    'datacoding'              => 'Veri Kodlama',
+    'datacoding-desc'         => 'Genelde 0 veya 1 yeterlidir. Türkçe karakter sorununda 1 veya 2 deneyebilirsiniz.',
+    'datacoding-0'            => '0 - GSM Basic',
+    'datacoding-1'            => '1 - GSM Turkish',
+    'datacoding-2'            => '2 - UCS2',
+    'timeout'                 => 'Zaman Aşımı',
+    'timeout-desc'            => 'API istek zaman aşımı süresi (saniye).',
+    'balance-info'            => 'Bakiye Bilgisi',
+    'balance-info-desc'       => 'Hesabınızda <strong>{credit}</strong> kredi bulunmaktadır.',
+    'save-button'             => 'Ayarları Kaydet',
+    'success1'                => 'Ayarlar Başarıyla Kaydedildi.',
+];

@@ -1,0 +1,23 @@
+<?php 
+return [
+    'name'              => 'Verimor',
+    'description'       => '',
+    'description2'      => '',
+    'username'          => 'Username',
+    'username-desc'     => 'Please enter the API username created in Verimor OIM.',
+    'password'          => 'API Password',
+    'password-desc'     => 'Please enter the API password created in Verimor OIM.',
+    'origin-name'       => 'Sender ID',
+    'origin-name-desc'  => 'Please enter an approved and active alphanumeric sender ID from your Verimor account.',
+    'datacoding'        => 'Datacoding',
+    'datacoding-desc'   => 'Use 0 or 1 in most cases. Try 1 or 2 if you have Turkish character issues.',
+    'datacoding-0'      => '0 - GSM Basic',
+    'datacoding-1'      => '1 - GSM Turkish',
+    'datacoding-2'      => '2 - UCS2',
+    'timeout'           => 'Timeout',
+    'timeout-desc'      => 'API request timeout in seconds.',
+    'balance-info'      => 'Credits',
+    'balance-info-desc' => 'Your account has <strong>{credit}</strong> credits.',
+    'save-button'       => 'Save Settings',
+    'success1'          => 'Settings Saved Successfully.',
+];
